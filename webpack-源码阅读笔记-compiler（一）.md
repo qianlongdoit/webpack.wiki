@@ -1,5 +1,4 @@
-## complier 主要执行顺序
-
+## complier
 **主要规定了webpack编译任务、hooks、 compilation上的方法的执行顺序**
 
 compiler上的钩子函数的执行顺序在官网中罗列的很详细了，参考下面链接。
